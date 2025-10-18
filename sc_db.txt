@@ -1,0 +1,34 @@
+create database sc_db;
+
+use sc_db;
+
+
+create table login(userid varchar(100) ,password varchar(50));
+
+create table students(sid varchar(50),name varchar(100),age int,gender varchar(10), addr varchar(500), mobile varchar(10), emailid varchar(100),class varchar(50), pic longblob);
+
+create table course(cname varchar(100),contents varchar(500), duration int,fees int);
+
+create table student_course(sid varchar(50),cname varchar(100),startdate date,fees int,feespaid int,balance int);
+
+create table student_payment(sid varchar(50),cname varchar(100),paymentdate date,amt int,mode varchar(10),duedate date);
+
+
+
+create table transaction(id varchar(50) ,bno varchar(50) , issue_date date ,issue_for varchar(20),return_date date,actual_return_date date,extra_days int,fineperday int, total int,payment_mode varchar(5));
+
+create table feedback(name varchar(100), emailid varchar(50) ,mobile varchar(10),feedback varchar(500));
+
+create table books_pdf(name varchar(100), pdffile longblob,cost int);
+
+insert into login values('admin@sc.com' ,'admin123');
+
+
+	
+
+
+
+
+
+
+
